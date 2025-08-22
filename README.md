@@ -1,4 +1,4 @@
-# 🌦️ Weather Prediction Project
+# 🌦️ Weather Type Prediction
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python)
 
