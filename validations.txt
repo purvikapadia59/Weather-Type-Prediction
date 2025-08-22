@@ -1,0 +1,4 @@
+1.check if the input contains null or empty values and disallow spaces.
+2.check if the input contains alphabets or special characters and disallow it.
+3.check if the input of precipitation,wind,temp_max contains negative numbers(can be = 0) and disallow it.
+4.check if input of min_temp and max_temp is numeric including negative values(as it can be in minus degrees also).
